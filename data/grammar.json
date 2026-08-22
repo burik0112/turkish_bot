@@ -1,0 +1,50 @@
+[
+    {
+        "rule_name": "Olumluluk eki -DIR",
+        "explanation": "Türkçede olumlu cümlelerde yüklem bulunan.values yerine -DIR ekini getirilir.",
+        "examples": "Bu bir kitaptır. / O bir öğretmendir.",
+        "level": "A1"
+    },
+    {
+        "rule_name": "Olumsuzluk eki -MAZ/MEZ",
+        "explanation": "Fillere eklenerek olumsuzluk bildirir.",
+        "examples": "Gelmez. / Gitmez. / Yapmaz.",
+        "level": "A1"
+    },
+    {
+        "rule_name": "Hal ekleri",
+        "explanation": "İsimlerin cümlenin içindeki görevlerini belirtir.",
+        "examples": "Evde (bulunma), Evden (ayrılma), Eve (yön), Evi (nesne)",
+        "level": "A2"
+    },
+    {
+        "rule_name": "Geçmiş zaman (-DI)",
+        "explanation": "Bir olayın gerçekleştiğini belirtir.",
+        "examples": "Gittim. / Geldi. / Yaptık.",
+        "level": "A2"
+    },
+    {
+        "rule_name": "Şimdiki zaman (-yor)",
+        "explanation": "Şu anda devam eden bir eylemi belirtir.",
+        "examples": "Gidiyorum. / Geliyor. / Yapıyoruz.",
+        "level": "A1"
+    },
+    {
+        "rule_name": "Gelecek zaman (-ecek/-acak)",
+        "explanation": "Henüz gerçekleşmemiş bir eylemi belirtir.",
+        "examples": "Gideceğim. / Gelecek. / Yapacağız.",
+        "level": "A2"
+    },
+    {
+        "rule_name": "Şart -SA",
+        "explanation": "Bir koşulun gerçekleşmesi durumunda ne olacağını belirtir.",
+        "examples": "Gelirse, giderse, yaparsa",
+        "level": "B1"
+    },
+    {
+        "rule_name": "Edilgen (-IL/-IN/-UL/-ÜN)",
+        "explanation": "Eylemin pasif olarak yapılması durumunu belirtir.",
+        "examples": "Yapıldı. / Gelindi. / Okundu.",
+        "level": "B1"
+    }
+]

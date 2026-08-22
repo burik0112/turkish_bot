@@ -1,0 +1,6 @@
+aiogram
+aiosqlite
+aiohttp
+python-dotenv
+openai-whisper
+imageio-ffmpeg

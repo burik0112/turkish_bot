@@ -1,0 +1,102 @@
+[
+    {
+        "question": "Istanbul hangi ülkededir?",
+        "option_a": "Türkiye",
+        "option_b": "Mısır",
+        "option_c": "İran",
+        "option_d": "Irak",
+        "correct_answer": "A",
+        "level": "A1",
+        "category": "Sayohat"
+    },
+    {
+        "question": "'Merhaba' ne demek?",
+        "option_a": "Teşekkürler",
+        "option_b": "Selam",
+        "option_c": "Hoşça kal",
+        "option_d": "Lütfen",
+        "correct_answer": "B",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "Türkçede 'ben' ne anlama gelir?",
+        "option_a": "Sen",
+        "option_b": "Biz",
+        "option_c": "Men (O'z)",
+        "option_d": "Siz",
+        "correct_answer": "C",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "'Su' kelimesinin Ruscha tarjimasi nima?",
+        "option_a": "Ekmek",
+        "option_b": "Süt",
+        "option_c": "Вода",
+        "option_d": "Çay",
+        "correct_answer": "C",
+        "level": "A1",
+        "category": "Oshxona"
+    },
+    {
+        "question": "Türkçede 'nasıl' ne demek?",
+        "option_a": "Qanday",
+        "option_b": "Qachon",
+        "option_c": "Qayerda",
+        "option_d": "Nima",
+        "correct_answer": "A",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "'Teşekkür ederim' ne demek?",
+        "option_a": "Kechirasiz",
+        "option_b": "Rahmat",
+        "option_c": "Salom",
+        "option_d": "Allo",
+        "correct_answer": "B",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "Türkçede 'bugün' ne demek?",
+        "option_a": "Kecha",
+        "option_b": "Ertaga",
+        "option_c": "Bugun",
+        "option_d": "Hozir",
+        "correct_answer": "C",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "'Kitap' kelimesining Ruscha tarjimasi nima?",
+        "option_a": "Тетрадь",
+        "option_b": "Книга",
+        "option_c": "Ручка",
+        "option_d": "Стол",
+        "correct_answer": "B",
+        "level": "A1",
+        "category": "Ta'lim"
+    },
+    {
+        "question": "Türkçede 'şu' ne demek?",
+        "option_a": "Bu",
+        "option_b": "Şu",
+        "option_c": "O",
+        "option_d": "Bunlar",
+        "correct_answer": "B",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "question": "'Güzel' kelimesining ma'nosi nima?",
+        "option_a": "Yomon",
+        "option_b": "Katta",
+        "option_c": "Chiroyli",
+        "option_d": "Kichik",
+        "correct_answer": "C",
+        "level": "A1",
+        "category": "Turmush"
+    }
+]

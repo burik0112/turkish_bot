@@ -1,0 +1,16 @@
+{
+    "errors": [
+        {
+            "wrong": "gitdim",
+            "correct": "gittim",
+            "explanation": "Türk tilida undoshlar moslashuvi (ünsüz benzeşmesi) qoidasiga ko'ra, 't' sert undoshidan keyin kelgan o'tgan zamon qo'shimchasi 'd' emas, 't' shaklida yoziladi (git + tim = gittim)."
+        }
+    ],
+    "scores": {
+        "grammar": 8,
+        "vocabulary": 9,
+        "naturalness": 7,
+        "overall": 8
+    },
+    "advice": "Jümlangiz umuman olganda tushunarli va yaxshi yozilgan. Biroq, ikkita kichik jihatga e'tibor bering: 1) 'gitdim' emas, 'gittim' deb yoziladi. 2) 'Film çok güzeldi ama biraz sıkıcıydı' (Film juda yaxshi edi, lekin bir oz zerikarli edi) ma'no jihatdan biroz qarama-qarshi. Tabiiyroq chiqishi uchun 'arkadaşım ile' o'rniga 'arkadaşımla' deyishingiz ham mumkin."
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "word": "Merhaba",
+        "translation": "Salom",
+        "example": "Merhaba, nasılsın?",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "word": "Teşekkür ederim",
+        "translation": "Rahmat",
+        "example": "Yardımınız için teşekkür ederim.",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "word": "Lütfen",
+        "translation": "Iltimos",
+        "example": "Bir su lütfen.",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "word": "Evet",
+        "translation": "Ha",
+        "example": "Evet, geliyorum.",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "word": "Hayır",
+        "translation": "Yo'q",
+        "example": "Hayır, istemiyorum.",
+        "level": "A1",
+        "category": "Kundalik"
+    },
+    {
+        "word": "Güzel",
+        "translation": "Chiroyli",
+        "example": "Bugün hava çok güzel.",
+        "level": "A1",
+        "category": "Turmush"
+    },
+    {
+        "word": "Yemek",
+        "translation": "Taom",
+        "example": "Yemek ne zaman hazır?",
+        "level": "A1",
+        "category": "Oshxona"
+    },
+    {
+        "word": "Su",
+        "translation": "Suv",
+        "example": "Bir bardak su verir misin?",
+        "level": "A1",
+        "category": "Oshxona"
+    },
+    {
+        "word": "Okul",
+        "translation": "Maktab",
+        "example": "Okula gidiyorum.",
+        "level": "A1",
+        "category": "Ta'lim"
+    },
+    {
+        "word": "İş",
+        "translation": "Ish",
+        "example": "İşim çok yoğun.",
+        "level": "A1",
+        "category": "Ish"
+    }
+]
