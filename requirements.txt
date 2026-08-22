@@ -1,6 +1,5 @@
 aiogram
-aiosqlite
+asyncpg
 aiohttp
 python-dotenv
-openai-whisper
 imageio-ffmpeg
