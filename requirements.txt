@@ -3,3 +3,4 @@ asyncpg
 aiohttp
 python-dotenv
 imageio-ffmpeg
+openai-whisper
